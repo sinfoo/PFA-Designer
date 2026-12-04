@@ -5,6 +5,9 @@ Patterns observed in ESPRIT / ISI / ENET'Com / ITBS templates and real reports. 
 ## Cover (page de garde)
 Top → bottom: République Tunisienne / Ministère de l'Enseignement Supérieur et de la Recherche Scientifique / (Université) / École · logos left+right · nature ("Rapport de Projet de Fin d'Année" or "…d'Études") · diploma line ("Cycle d'ingénieur en …, spécialité …, Xe année") · **Titre** (+ sous-titre) · "Réalisé par" · "Encadré par" (académique, + professionnel if company) · host company/logo if any · (jury block at PFE: Président, Rapporteur, Encadrants) · "Année universitaire 20xx–20yy". One accent colour, lots of white space. Implemented in `template/cover.tex`; fields in `meta.tex`.
 
+## English-language reports (classic layout)
+Same patterns, English headings and order: Dedication → Acknowledgments → Abstract + *Keywords* → Résumé + *Mots clés* → Contents → lists → General introduction (six moves, see `structure.md`) → … → Conclusion. Use "we" for a pair/team, active voice. Abstract first, French résumé second.
+
 ## Dédicace (optional, 2–5 lines, right-aligned italic)
 Pattern: who (parents → siblings → one friend/teacher/other) + *one concrete reason each*. Short beats long.
 - Weak: "À mes chers parents, source de tendresse et d'amour, qui m'ont soutenu tout au long de mon parcours."

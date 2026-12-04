@@ -19,7 +19,7 @@ Most PFA reports fail the same way: generic context, diagrams that do not match 
 
 Structure and wording patterns come from about 9 real Tunisian PFE reports and 5 templates and guides (INSAT, ISI, ISI El Manar, EPMPT, ISIMed, ISET, ENSIT, ESPRIT template, ENET'Com, ENIT TIC, IT Business School, FSGF and ISEAHM guides, SupCom charter). Findings are in [`reference/structure.md`](skill/rapport-pfa-elite-designer/reference/structure.md).
 
-Honest limits: no public ESPRIT PFA grid, no INSAT/ENIT margin rules and no real PFA report were found. PFA reports reuse the PFE skeleton, shorter. Always check your school's own rules.
+Honest limits: no public ESPRIT PFA grid, few official margin rules and no real PFA report were found. PFA reports reuse the PFE skeleton, shorter. Always check your school's own rules.
 
 ## What you get
 
@@ -34,6 +34,7 @@ Honest limits: no public ESPRIT PFA grid, no INSAT/ENIT margin rules and no real
 | `reference/diagrams.md` | Code → diagram mapping, TikZ starter, figure checklist |
 | `reference/evaluation.md` | Jury grid, QA checklist, defense question prep |
 | `template/` | XeLaTeX skeleton that compiles as-is: cover, front matter, 5 chapters, conclusion, biblatex, annexes |
+| `template/profiles/classic/` | Optional classic layout: sober LaTeX-report look, framed cover (end-of-year or final-year variant, no logos), English 4-chapter skeleton |
 | `scripts/analyze_repo.py` | Read-only repo fact extractor (stack, routes, models, tests, git timeline) → JSON |
 | `scripts/build.sh` | `latexmk -xelatex` build with error summary (falls back to Tectonic) |
 | `scripts/lint_report.py` | Placeholders, unreferenced figures, citations vs bibliography, clichés, repeated openers, flat rhythm, page budget |

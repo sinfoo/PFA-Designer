@@ -1,0 +1,53 @@
+% Classic cover: full-page frame, centred, title between two rules. No logos by design.
+% \RCoverType = pfa (authors/class/supervisor) or pfe (degree, host company, defense date, jury). Fields in meta.tex.
+\begin{titlepage}
+\thispagestyle{empty}\centering
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=.6pt] ([xshift=1cm,yshift=-.8cm]current page.north west) rectangle ([xshift=-1cm,yshift=.8cm]current page.south east);
+\end{tikzpicture}
+\vspace*{1.2cm}
+{\RUniversity\par}\vspace{4pt}
+{\bfseries\RSchool\par}\vspace{4pt}
+{\RDepartment\par}
+\ifdefstring{\RCoverType}{pfe}{%
+  \vspace{2cm}
+  {\Large\bfseries\RKind\par}\vspace{10pt}
+  {\itshape Submitted by:\par}\vspace{4pt}
+  {\large\bfseries\RAuthors\par}\vspace{8pt}
+  {\itshape In partial fulfillment of the requirements for the:\par}\vspace{4pt}
+  {\large\bfseries\RDiploma\par}\vspace{4pt}
+}{%
+  \vspace{3cm}
+  {\large\bfseries\RKind\par}\vspace{1cm}
+}
+\rule{\linewidth}{1.2pt}\\[8pt]
+{\huge\bfseries\RTitle\par}\vspace{4pt}
+\rule{\linewidth}{.8pt}
+\ifdefstring{\RCoverType}{pfe}{%
+  \vspace{.8cm}
+  {\itshape Host Company:\par}{\bfseries\RCompany\par}
+  \vspace{.8cm}
+  \begin{flushleft}
+  {\itshape Defense Date:} \textbf{\RDefenseDate}\\[1cm]
+  \hspace*{.2cm}{\itshape Jury Members:}\\[.5cm]
+  \hspace*{.2cm}\begin{tabular}{@{}ll@{}}
+  President: & \textbf{\RJuryPresident}\\
+  Co-President: & \textbf{\RJuryCoPresident}\\
+  Reviewer: & \textbf{\RJuryReviewer}\\
+  Company Supervisor: & \textbf{\RCompanySupervisor}\\
+  Academic Supervisor: & \textbf{\RSupervisors}\\
+  \end{tabular}
+  \end{flushleft}
+}{%
+  \vspace{1.6cm}
+  {\Large\itshape Authors:\par}\vspace{4pt}
+  {\large\RAuthors\par}\vspace{.8cm}
+  {\Large\itshape Class:\par}\vspace{4pt}
+  {\large\RClass\par}\vspace{.8cm}
+  {\Large\itshape Supervised by:\par}\vspace{4pt}
+  {\large\RSupervisors\par}
+}
+\vfill
+{Academic Year: \RYear\par}
+\vspace*{3cm}
+\end{titlepage}

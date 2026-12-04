@@ -1,0 +1,25 @@
+\documentclass[12pt,a4paper,oneside]{report}
+\input{meta}
+\input{style}
+\hypersetup{pdftitle={\RTitle}}
+\begin{document}
+\pagenumbering{alph}\input{cover}   % alph: cover gets its own page anchor (no duplicate "page 1")
+% classic: arabic numbering from the first page after the cover (no roman front matter)
+\pagenumbering{arabic}\setcounter{page}{1}
+\input{sections/00-dedicace}       % not in TOC
+\input{sections/00-remerciements}  % Acknowledgments, not in TOC
+\input{sections/00-resume}         % Abstract (EN) then Résumé (FR), not in TOC
+\tableofcontents
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{List of Figures}\listoffigures
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{List of Tables}\listoftables
+\input{sections/00-acronymes}
+\input{sections/01-introduction}
+\input{sections/10-chapitre1}
+\input{sections/20-chapitre2}
+\input{sections/30-chapitre3}
+\input{sections/40-chapitre4}
+\input{sections/90-conclusion}
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
+\printbibliography[title=Bibliography]
+\IfFileExists{sections/99-annexes.tex}{\appendix\input{sections/99-annexes}}{}
+\end{document}
